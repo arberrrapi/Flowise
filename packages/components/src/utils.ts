@@ -2304,6 +2304,7 @@ export const isReasoningModelOpenAI = (name: string): boolean => {
     if (name === 'codex-mini') return true
     if (name.includes('gpt-5') && name.includes('-chat')) return false
     if (name.includes('gpt-5')) return true
+    if (name.includes('gpt-6')) return true
     return false
 }
 
