@@ -1762,6 +1762,30 @@
             "name": "chatOpenAI",
             "models": [
                 {
+                    "label": "gpt-6.3-astra",
+                    "name": "gpt-6.3-astra",
+                    "input_cost": 0.000008,
+                    "output_cost": 0.00004
+                },
+                {
+                    "label": "gpt-6.2-sol",
+                    "name": "gpt-6.2-sol",
+                    "input_cost": 0.000002,
+                    "output_cost": 0.00001
+                },
+                {
+                    "label": "gpt-6.1-terra",
+                    "name": "gpt-6.1-terra",
+                    "input_cost": 0.000001,
+                    "output_cost": 0.000005
+                },
+                {
+                    "label": "gpt-6-luna",
+                    "name": "gpt-6-luna",
+                    "input_cost": 0.0000001,
+                    "output_cost": 0.0000005
+                },
+                {
                     "label": "gpt-5.5",
                     "name": "gpt-5.5",
                     "input_cost": 0.000005,

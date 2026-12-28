@@ -276,6 +276,9 @@ class ChatOpenAI_ChatModels implements INode {
             obj.reasoning = reasoning
         }
 
+        // Chat Completions rejects function calling with reasoning on GPT-6, so use the Responses API
+        if (modelName.includes('gpt-6')) obj.useResponsesApi = true
+
         let parsedBaseOptions: any | undefined = undefined
 
         if (baseOptions) {
